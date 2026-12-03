@@ -4,12 +4,8 @@ image: "joe_2.jpg"
 links:
   - label: LinkedIn
     url: "https://www.linkedin.com/in/joe-varberg-8855a991/"
-  - label: Twitter
-    url: "https://twitter.com/jmvarberg"
   - label: Google Scholar
     url: "https://scholar.google.com/citations?user=OW7nRcIAAAAJ&hl=en&authuser=1"
-  - label: KC RiBS
-    url: "https://twitter.com/KC_RiBS"
   - label: Email
     url: "mailto:jmvarberg@gmail.com"
 output:
@@ -17,16 +13,17 @@ output:
   postcards::jolla
 ---
  
-I am an interdisciplinary biologist & data scientist, with a Ph.D. in Pharmacology and over a decade of experience in the areas of molecular and cell biology, genetics, microscopy and image analysis. I currently live in the Kansas City metro area where I am a Scientist working in the [Systems Mass Spectrometry](https://www.stowers.org/technology/proteomics) group at the [Stowers Institute for Medical Research](https://www.stowers.org). I use and develop open science tools to analyze and integrate multi-omics datasets including single-cell RNA-sequencing, spatial transcriptomics, quantitative proteomics and imaging mass spectrometry. I’m passionate about open science, data visualization, scientific communication and building the scientific research community in the Kansas City region. 
+I am an interdisciplinary biologist & bioinformatictian, with a Ph.D. in Pharmacology and over a decade of experience in the areas of molecular and cell biology, genetics, microscopy and image analysis. I currently live in the Kansas City metro area where I am a Senior Bioinformatics Scientist working in the Biostatistics and Computational Biology Core within the Center for Population Health and Outcomes Research at [Children's Mercy Research Institute](https://www.childrensmercy.org/childrens-mercy-research-institute/research-areas/biostatistics-and-computational-biology-core/). I use and develop open science tools to analyze and integrate multi-omics data from bulk and single-cell RNA-sequencing, spatial transcriptomics and proteomics, and genomics datasets. I’m passionate about open science, data visualization, scientific communication and building the scientific research community in the Kansas City region. 
 
-Currently:
+### Currently
 
-Listening to - [Hans Philip - Hjertebrand](https://www.youtube.com/watch?v=LgVvFOkgK5o)
+__Listening to__ - [Jack Garrat - Pillars (Jack of All Trades)](https://www.youtube.com/watch?v=9ySHnZiMhUc&list=RD9ySHnZiMhUc&start_radio=1)
 
-Reading - [Carlos Ruiz Zafón - The Shadow of the Wind](https://www.carlosruizzafon.com/en/la-sombra-del-viento/index.php)
+__Reading__ - [John Steinbeck - East of Eden](https://www.penguinrandomhouse.com/books/541274/east-of-eden-by-john-steinbeck/)
 
-Drinking - [Revocup - Ethiopian Sidamo Natural](https://revocup.com)
+__Drinking__ - [Verve - Bronson](https://www.vervecoffee.com/products/bronson-french-roast)
 
+__Learning & Building__ - Nextflow pipeline development and [nf-core](https://nf-co.re) tools for [bacterial genome assembly and annotation](https://github.com/jmvarberg/annotyper) and genetic ancestry analysis. 
 
 ![Structured illumination microscopy image of human retinal epithelial cells (RPE1) visualizing actin (grey/white), DNA (cyan), nucleoli (magenta), and nuclear pore complexes (yellow). ](./rep1_sim_03_SIR_ALX_PRJ_edits_merged.tif){#id .class width=100% height=100%}
 
